@@ -37,3 +37,9 @@ profanity-filter-chat/
 ├── filter_engine.py     # Pre-trained DistilBERT model loader, inference, and masking logic
 ├── requirements.txt     # Python package dependencies
 └── README.md            # Project documentation and usage instructions
+
+## 🎥 Demo Preview
+Input: "you ******* *****" (Original message containing toxic words)
+Output: Masked with asterisks (*) and flagged with per-word toxicity probabilities inside the View AI Inference & Tensor Analysis expander.
+
+![Demo Preview](demo.png)
